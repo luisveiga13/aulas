@@ -1,0 +1,57 @@
+body{
+    background-color: black;
+    color: rgb(214, 214, 214);
+    text-align: center;
+}
+
+.banner{
+    width:100%;
+}
+
+h1{
+    text-align: center;
+    color: rgb(85, 164, 255);
+    font-family: Clash;
+    font-size: 40px;
+    margin-bottom: 0;
+
+    
+
+}
+
+h2{
+    text-align: center;
+    color: rgb(85, 164, 255);
+    font-family: Clash;
+    font-size: 30px;
+    margin-bottom: 0;
+
+}    
+p{
+    padding: 30px;
+    margin:30px;
+    text-align: justify;
+    margin-top: 0;
+    
+}
+
+hr{
+    border: 3px dashed rgb(20, 139, 218);
+}
+
+.Cartas{
+    width: 130px;
+
+}
+
+.Cartas:hover{
+    scale: 1.2;
+}
+
+
+@font-face {
+    font-family: 'Clash';
+    src: url(ClassicStroke.ttf);
+}
+
+
